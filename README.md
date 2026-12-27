@@ -2,6 +2,9 @@
 
 Ship a crisp, sub-1 MB **1280×720 SaaS launch teaser video** from a single JSON file — manually or via your AI coding agent (**Claude Code**, **Cursor**, or **Gemini CLI**).
 
+![16:9 Launch Video Preview — rendered from config/sample.json](docs/preview-16x9.jpg)
+
+
 - **JSON-driven Remotion 4 composition** (`ProductHero16x9`, 30fps, 10s)
 - **Built-in WCAG 2.1 contrast guard** (`src/utils/contrast.ts`) so brand accents stay readable on dark backgrounds
 - **One-command FFmpeg `+faststart` web encoder** (`yuv420p`, TV range, bt709, instant-play MP4 + poster JPG)
