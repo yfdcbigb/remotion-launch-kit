@@ -1,0 +1,14 @@
+{
+  "brand": "PulseMetrics",
+  "tagline": "Real-Time Revenue Telemetry for SaaS",
+  "headline": "Know which feature drives upgrades in 60 seconds.",
+  "bullets": [
+    "One-line SDK with zero layout shift",
+    "Live funnel drop-off alerts in Slack",
+    "Export clean MRR attribution reports"
+  ],
+  "cta": "Start Free 14-Day Trial",
+  "accentColor": "#6366F1",
+  "bgColor": "#090D16",
+  "url": "pulsemetrics.app"
+}
