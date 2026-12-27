@@ -79,6 +79,11 @@ Point your agent at `SKILL.md` in this repo and prompt:
 **Want us to audit your site and deliver a custom 30s video in 48 hours?**
 → **[LaunchBoost 48h ($299)](https://launchboost-48h.dafen5285.workers.dev/)**
 
+## Related Tools
+
+- [vibe-launch-audit](https://github.com/yfdcbigb/vibe-launch-audit): free MIT 12-point pre-launch audit CLI + AI agent `SKILL.md` for vibe-coded websites (Claude Code, Cursor, Gemini CLI). Catches broken Open Graph cards, accidental `noindex`, missing favicons/sitemaps, and leaked localhost URLs or test keys.
+- [Ship-Ready Launch Pack ($29) or Full Launch Bundle ($69)](https://launchboost-48h.dafen5285.workers.dev/launch-pack): the $69 bundle pairs this $49 Remotion Video Kit with the $29 Launch Pack (Save $9).
+
 ---
 
 ## License
