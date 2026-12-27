@@ -68,6 +68,8 @@ Point your agent at `SKILL.md` in this repo and prompt:
 | Pro AI Agent `SKILL.md` (All 6 Formats + Batch Mode) | Basic (1 format) | ✅ Full Pro Skill |
 | Commercial License | MIT | Commercial + Client Work |
 
+![Three formats side by side: 16:9 Product Hero, 1:1 Social Square and 9:16 Vertical Reels, rendered from JSON](docs/formats-showcase.jpg)
+
 👉 **[Get the $49 Pro Pack (6 Templates + MovingWatermark + Batch Renderer) →](https://launchboost-48h.dafen5285.workers.dev/kit)**
 
 ---
