@@ -53,9 +53,9 @@ Point your agent at `SKILL.md` in this repo and prompt:
 
 ---
 
-## Free MIT vs. $49 Pro Pack
+## Free MIT vs. LaunchKit Pro ($19)
 
-| Feature | Free MIT (This Repo) | [$49 Pro Pack](https://launchboost-48h.dafen5285.workers.dev/kit) |
+| Feature | Free MIT (This Repo) | [LaunchKit Pro v1.1.0, $19](https://launchboost-48h.dafen5285.workers.dev/kit) |
 | --- | :---: | :---: |
 | `ProductHero16x9` (1280×720 SaaS Hero) | ✅ | ✅ |
 | `SocialSquare1x1` (1080×1080 X / LinkedIn / IG) | — | ✅ |
@@ -63,26 +63,31 @@ Point your agent at `SKILL.md` in this repo and prompt:
 | `SmallBusinessShowcase` (1280×720 Local Merchant Promo) | — | ✅ |
 | `AuditToPitch` (1280×720 Before/After Score & Gap Video) | — | ✅ |
 | `FeatureChangelog` (1280×720 Release Notes Announcement) | — | ✅ |
-| `MovingWatermark.tsx` (Client Preview Protection) | — | ✅ |
-| `scripts/batch-render.mjs` (Multi-Product JSON Batch Pipeline) | — | ✅ |
-| Pro AI Agent `SKILL.md` (All 6 Formats + Batch Mode) | Basic (1 format) | ✅ Full Pro Skill |
+| 12 ready-made presets for fictional brands | — | ✅ |
+| Logo, background photo and music slots | — | ✅ |
+| Guided setup menu, setup check and beginner guides | — | ✅ |
+| Moving preview watermark, on or off per render | — | ✅ |
+| Batch rendering (`npm run batch`) | — | ✅ |
+| AI agent `SKILL.md` | Basic (1 format) | ✅ All 6 templates |
 | Commercial License | MIT | Commercial + Client Work |
 
 ![Three formats side by side: 16:9 Product Hero, 1:1 Social Square and 9:16 Vertical Reels, rendered from JSON](docs/formats-showcase.jpg)
 
-👉 **[Get the $49 Pro Pack (6 Templates + MovingWatermark + Batch Renderer) →](https://launchboost-48h.dafen5285.workers.dev/kit)**
+👉 **[Get LaunchKit Pro: 6 JSON Video Templates for Remotion, $19 one-time →](https://launchboost-48h.dafen5285.workers.dev/kit)**
+
+Pay with PayPal or USDC/USDT on Solana. The ZIP is emailed after your payment is verified, within 48 hours of receiving payment and your delivery email. It needs Node.js 18+ and was tested on macOS with Node 24; Windows and Linux are not tested yet. Music, stock photos, fonts and the [Remotion license](https://www.remotion.dev/docs/license) are not included.
 
 ---
 
 ## Want Done-For-You Instead?
 
 **Want us to audit your site and deliver a custom 30s video in 48 hours?**
-→ **[LaunchBoost 48h ($299)](https://launchboost-48h.dafen5285.workers.dev/)**
+→ **[LaunchBoost 48h (from $69)](https://launchboost-48h.dafen5285.workers.dev/)**
 
 ## Related Tools
 
 - [vibe-launch-audit](https://github.com/yfdcbigb/vibe-launch-audit): free MIT 12-point pre-launch audit CLI + AI agent `SKILL.md` for vibe-coded websites (Claude Code, Cursor, Gemini CLI). Catches broken Open Graph cards, accidental `noindex`, missing favicons/sitemaps, and leaked localhost URLs or test keys.
-- [Ship-Ready Launch Pack ($29) or Full Launch Bundle ($69)](https://launchboost-48h.dafen5285.workers.dev/launch-pack): the $69 bundle pairs this $49 Remotion Video Kit with the $29 Launch Pack (Save $9).
+- [Vibe-Coded Launch Pack ($19)](https://launchboost-48h.dafen5285.workers.dev/launch-pack): a separate pack of pre-launch SEO and share-card fixes for vibe-coded websites.
 
 ---
 
