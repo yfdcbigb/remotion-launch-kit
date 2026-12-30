@@ -1,0 +1,22 @@
+{
+  "name": "Acme Logs",
+  "tagline": "Find the error without scrolling through the noise.",
+  "steps": [
+    {
+      "command": "npm install -g @acme-example/logs",
+      "output": ["added 1 package in 2s"]
+    },
+    {
+      "command": "cat server.log | acme-logs --only errors",
+      "output": [
+        "12:04:21  payment webhook timed out",
+        "12:04:38  payment webhook timed out",
+        "2 errors in 1,204 lines"
+      ]
+    }
+  ],
+  "install": "npm install -g @acme-example/logs",
+  "url": "example.com/acme-logs",
+  "accent": "#D9480F",
+  "background": "#F3EFE6"
+}

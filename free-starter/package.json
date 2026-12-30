@@ -1,0 +1,30 @@
+{
+  "name": "remotion-terminal-announcement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free MIT Remotion starter: turn a small JSON file into an animated terminal announcement video.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "check": "node scripts/make.mjs check",
+    "still": "node scripts/make.mjs still",
+    "render": "node scripts/make.mjs render",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/validate.test.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

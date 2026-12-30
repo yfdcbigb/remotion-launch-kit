@@ -5,6 +5,8 @@ Ship a crisp, sub-1 MB **1280×720 SaaS launch teaser video** from a single JSON
 ![16:9 Launch Video Preview — rendered from config/sample.json](docs/preview-16x9.jpg)
 
 
+**New: [free terminal announcement starter](free-starter/)** for CLIs, packages and developer tools. It types your commands, shows their output and ends on your install line. MIT, with its own README and agent skill.
+
 - **JSON-driven Remotion 4 composition** (`ProductHero16x9`, 30fps, 10s)
 - **Built-in WCAG 2.1 contrast guard** (`src/utils/contrast.ts`) so brand accents stay readable on dark backgrounds
 - **One-command FFmpeg `+faststart` web encoder** (`yuv420p`, TV range, bt709, instant-play MP4 + poster JPG)
@@ -58,6 +60,7 @@ Point your agent at `SKILL.md` in this repo and prompt:
 | Feature | Free MIT (This Repo) | [LaunchKit Pro v1.1.0, $19](https://launchboost-48h.dafen5285.workers.dev/kit) |
 | --- | :---: | :---: |
 | `ProductHero16x9` (1280×720 SaaS Hero) | ✅ | ✅ |
+| [`TerminalAnnouncement`](free-starter/) (1280×720 CLI and developer tool announcement) | ✅ | — |
 | `SocialSquare1x1` (1080×1080 X / LinkedIn / IG) | — | ✅ |
 | `VerticalReels9x16` (1080×1920 Reels / TikTok / Shorts) | — | ✅ |
 | `SmallBusinessShowcase` (1280×720 Local Merchant Promo) | — | ✅ |
@@ -68,7 +71,7 @@ Point your agent at `SKILL.md` in this repo and prompt:
 | Guided setup menu, setup check and beginner guides | — | ✅ |
 | Moving preview watermark, on or off per render | — | ✅ |
 | Batch rendering (`npm run batch`) | — | ✅ |
-| AI agent `SKILL.md` | Basic (1 format) | ✅ All 6 templates |
+| AI agent `SKILL.md` | One for each free template | ✅ All 6 templates |
 | Commercial License | MIT | Commercial + Client Work |
 
 ![Three formats side by side: 16:9 Product Hero, 1:1 Social Square and 9:16 Vertical Reels, rendered from JSON](docs/formats-showcase.jpg)
@@ -93,4 +96,4 @@ Pay with PayPal or USDC/USDT on Solana. The ZIP is emailed after your payment is
 
 ## License
 
-MIT — free to use, modify, and ship in commercial projects.
+MIT — free to use, modify, and ship in commercial projects. Remotion is a separate dependency with [its own license](https://www.remotion.dev/docs/license): free for individuals and small companies, paid for larger ones.

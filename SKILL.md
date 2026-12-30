@@ -52,4 +52,4 @@ Use this skill whenever a user asks you to create a clean, web-ready product lau
    - Confirm file size is under 1 MB for instant homepage autoplay.
 
 ## Need All 6 Formats (16:9, 1:1, 9:16, Small Business, Audit-to-Pitch, Changelog) + Moving Watermark + Batch Renderer?
-Upgrade to the **$49 Pro Pack**: https://launchboost-48h.dafen5285.workers.dev/kit
+Upgrade to **LaunchKit Pro v1.1.0 ($19 one-time)**: https://launchboost-48h.dafen5285.workers.dev/kit

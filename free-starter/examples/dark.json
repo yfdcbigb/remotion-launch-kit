@@ -1,0 +1,19 @@
+{
+  "name": "Example Deploy 2.0",
+  "tagline": "Preview every branch before it reaches your users.",
+  "steps": [
+    { "command": "example-deploy login" },
+    {
+      "command": "example-deploy preview --branch checkout-redesign",
+      "output": ["Building 38 files", "Preview ready in 11s"]
+    },
+    {
+      "command": "example-deploy promote checkout-redesign",
+      "output": ["Live on example.com"]
+    }
+  ],
+  "install": "npx @acme-example/deploy preview",
+  "url": "example.com/deploy",
+  "accent": "#2F9E8F",
+  "background": "#10312D"
+}
